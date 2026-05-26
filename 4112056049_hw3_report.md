@@ -50,7 +50,9 @@
 
 ### 1. GPT 輔助內容說明
 *   本專案在特徵工程（特別是 VIF 計算程式的撰寫）與預測區間繪圖（使用 `statsmodels.get_prediction().summary_frame()`）的實作上，充分使用了 ChatGPT / Gemini (Antigravity) 進行協助。
-*   **GPT 對話過程**已另外匯出為 PDF 檔（或列印附加於報告後方）。
+*   **GPT 對話過程呈現**：
+    所有與 AI 助手的對話紀錄已經過完整擷取，並整理為 Markdown 與 PDF 檔案（請參閱附件 `4112056049_hw3_chat_log.pdf`）。同時，完整的對話日誌也已經同步上傳至本專案的 GitHub 儲存庫中，方便線上檢閱：
+    👉 [點擊此處查看線上完整對話紀錄 (GitHub)](https://github.com/KaitingWu/HW3/blob/main/4112056049_hw3_chat_log.md)
 
 ### 2. NotebookLM 研究摘要
 **(此為針對網路上同主題解法之研究摘要)**
